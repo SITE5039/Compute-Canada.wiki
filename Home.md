@@ -3,14 +3,15 @@
 [Why do you care?](#header2)  
   
 <a name="header1"/>
+
 ## What is Compute Canada?
 Compute Canada is an infrastructure of "supercomputers":: four clusters with lots of CPUs/GPUs designed for high performance computing each hosted by a different Canadian university.
 
 The names of the clusters are:
-Arbutus: hosted by U of Victoria
-Cedar: hosted by SFU
-Graham: hosted by Waterloo
-Niagara: hosted by U of T
+* Arbutus: hosted by U of Victoria
+* Cedar: hosted by SFU
+* Graham: hosted by Waterloo
+* Niagara: hosted by U of T
 
 ![](https://github.com/SITE5039/Compute-Canada/blob/master/Capture2.PNG)
 
@@ -27,6 +28,7 @@ Here and here you can find general information about the Compute Canada clusters
 The Compute Canada wiki is an excellent/comprehensive source of information about Compute Canada. It includes video tutorials and much, much more -- I highly encourage you to have a look.
 
 <a name="header2"/>
+
 ## Why do you care?
 My understanding is that most (all?) of you are doing thesis work related to machine learning. Most machine learning algorithms require a heavy amount of RAM and CPU resources, and are highly parallelizable.
 
