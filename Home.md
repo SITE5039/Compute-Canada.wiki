@@ -7,7 +7,7 @@ Cedar: hosted by SFU
 Graham: hosted by Waterloo
 Niagara: hosted by U of T
 
-
+![](https://github.com/SITE5039/Compute-Canada/blob/master/Capture2.PNG)
 
 Even though they are physically in different parts of the country, all of the clusters are accessible to students/faculty in any Canadian university. So the map above is just to satiate your curiosity -- we can treat all the clusters like they are down the street.
 
@@ -15,7 +15,7 @@ The two clusters called Cedar and Graham are of particular interest because they
 
 Below are the specs for the Cedar and Graham clusters
 
-
+![](https://github.com/SITE5039/Compute-Canada/blob/master/Capture1.PNG)
 
 Here and here you can find general information about the Compute Canada clusters/infrastructure.
 
