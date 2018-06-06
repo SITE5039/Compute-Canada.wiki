@@ -39,3 +39,23 @@ That's just a fancy phrasing to say that your code will run better on a better m
 Sometimes that can mean the difference between waiting 10 days for your job to finish versus waiting 1 hour. In other words, Compute Canada can save you time.
 
 As a side benefit, the tools you will learn may be useful on the job market -- assuming you want to work in industry and/or continue doing machine learning work.
+
+<a name="header3"/>
+
+## Creating your Compute Canada account
+To get access to the Compute Canada clusters you need to get a Compute Canada account.
+
+This is easy but the process of confirmation takes a few days.
+
+Fill out the application form here: https://ccdb.computecanada.ca/account_application
+
+Most fields are obvious, but a few are not:
+
+* On the first page, "Consent to Access User Data"
+  * They explain that it's only for support purposes and occasionally needed to help you. I recommend saying yes, because otherwise they may not be able to get into you account to fix things if you need help. Of course this is your choice.
+* On the next page, under "Institution", pick "CAC: University of Ottawa"
+* For Department, I chose "School of Electrical Engineering and Computer Science"
+* For sponsor, type in <will add when repo becomes private>
+  * This is prof Mao's "Compute Canada Role ID"
+
+You will then get a confirmation e-mail, followed by a verification of your account by Compute Canada, and finally prof Mao will get a confirmation e-mail. The whole confirmation takes a few days.
