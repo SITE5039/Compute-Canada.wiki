@@ -1,6 +1,7 @@
 # Table of Contents  
 [What is Compute Canada?](#header1)  
 [Why do you care?](#header2)  
+[Creating your Compute Canada account](#header3) 
   
 <a name="header1"/>
 
