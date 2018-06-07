@@ -2,6 +2,7 @@
 [What is Compute Canada?](#header1)  
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3) 
+[ssh setup](#header4) 
   
 <a name="header1"/>
 
@@ -60,3 +61,48 @@ Most fields are obvious, but a few are not:
   * This is prof Mao's "Compute Canada Role ID"
 
 You will then get a confirmation e-mail, followed by a verification of your account by Compute Canada, and finally prof Mao will get a confirmation e-mail. The whole confirmation takes a few days.
+
+<a name="header4"/>
+
+## ssh setup
+
+# Quick and dirty
+1. download putty 
+2.  open putty
+3.  under Host Name, type <username>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
+4.  Click Open
+5.  The first time, it will probably ask you if you trust the connection. Click yes
+6.  A terminal should open and it should prompt you for a password. This is your Compute Canada password you used to set up your account.
+
+You're on Compute Canada!
+
+# Longer and better
+Now if you don't want to have to type anything at all in the future, you must follow a much longer set of instructions (but only the first time)
+
+1. download putty and puttygen
+2. open puttygen
+3. Click the "Generate" button. You will then be asked to move your mouse around to generate random data to be used to create the key.
+4. Save the "ssh-rsa blablabla" string (public key) that shows up on screen for use in later step
+5. Click the "Save private key" button and choose a meaningful file name (e.g. compute_canada.ppk).
+6. Click Ok (or X button, I forget) to get out of puttygen
+7. open putty
+8.  go to Connection->SSH->Auth and clicking the "Browse" button to find the private key file you saved in step 5 
+9. under Host Name, type <username>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
+10. go back to Session->Saved Session and type graham. Then click save
+11. Click Open
+12. The first time, it will probably ask you if you trust the connection. Click yes
+13. A terminal should open and it should prompt you for a password. This is your Compute Canada password you used to set up your account.
+14. type this command, and if it asks you for a passphrase just press enter (note that IT guys would yell if they saw an empty passphrase because its supposedly unsafe -- but it will save you typing in the future. If you want to be safe use a passphrase)
+ssh-keygen -b 2048 -t rsa
+15.  type these command but replace "ssh-rsa blablabla" with the string you saved in step 4:
+echo "" >> ~/.ssh/authorized_keys
+echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys
+
+
+16. Now, close your putty terminal. 
+17. Re-open putty.
+18. Under Saved Sessions click on Graham
+19. click on Load
+20. Click Open
+
+You should now be in on the Graham server and it should not have asked you for a password.
