@@ -56,7 +56,7 @@ Most fields are obvious, but a few are not:
   * They explain that it's only for support purposes and occasionally needed to help you. I recommend saying yes, because otherwise they may not be able to get into you account to fix things if you need help. Of course this is your choice.
 * On the next page, under "Institution", pick "CAC: University of Ottawa"
 * For Department, I chose "School of Electrical Engineering and Computer Science"
-* For sponsor, type in <will add when repo becomes private>
+* For sponsor, type in hkq-940-01
   * This is prof Mao's "Compute Canada Role ID"
 
 You will then get a confirmation e-mail, followed by a verification of your account by Compute Canada, and finally prof Mao will get a confirmation e-mail. The whole confirmation takes a few days.
