@@ -66,7 +66,7 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 ## ssh setup on Windows
 
-This is a much condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, setup in Mac/Linux. They also explain "why" you are doing each step.
+This is a much condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain "why" you are doing each step.
 
 ### Quick and dirty
 1. download putty 
