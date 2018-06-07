@@ -71,7 +71,7 @@ This is a much condensed version of the [Compute Canada ssh instructions](https:
 ### Quick and dirty
 1. download putty 
 2.  open putty
-3.  under Host Name, type <username>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
+3.  under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
 4.  Click Open
 5.  The first time, it will probably ask you if you trust the connection. Click yes
 6.  A terminal should open and it should prompt you for a password. This is your Compute Canada password you used to set up your account.
@@ -79,8 +79,9 @@ This is a much condensed version of the [Compute Canada ssh instructions](https:
 You're on Compute Canada!
 
 ### Longer and better
-Now if you don't want to have to type anything at all in the future, you must follow a much longer set of instructions (but only the first time)
+Now if you don't want to have to type in \<username\>@graham.computecanada.ca every time you log in, and if you don't want to have to type in your password, you can follow this longer set of instructions.
 
+#### One time
 1. download putty and puttygen
 2. open puttygen
 3. Click the "Generate" button. You will then be asked to move your mouse around to generate random data to be used to create the key.
@@ -94,14 +95,14 @@ Now if you don't want to have to type anything at all in the future, you must fo
 11. Click Open
 12. The first time, it will probably ask you if you trust the connection. Click yes
 13. A terminal should open and it should prompt you for a password. This is your Compute Canada password you used to set up your account.
-14. type this command, and if it asks you for a passphrase just press enter (note that IT guys would yell if they saw an empty passphrase because its supposedly unsafe -- but it will save you typing in the future. If you want to be safe use a passphrase)
-ssh-keygen -b 2048 -t rsa
-15.  type these command but replace "ssh-rsa blablabla" with the string you saved in step 4:
-echo "" >> ~/.ssh/authorized_keys
-echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys
-
-
+14. type this command, and if it asks you for a passphrase just press enter (note that IT guys would yell if they saw an empty passphrase because its supposedly unsafe -- but it will save you typing in the future. If you want to be safe use a passphrase)  
+`ssh-keygen -b 2048 -t rsa`
+15.  type these command but replace "ssh-rsa blablabla" with the string you saved in step 4:  
+`echo "" >> ~/.ssh/authorized_keys`  
+`echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`  
 16. Now, close your putty terminal. 
+
+#### Every time
 17. Re-open putty.
 18. Under Saved Sessions click on Graham
 19. click on Load
