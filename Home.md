@@ -1,8 +1,8 @@
 # Table of Contents  
 [What is Compute Canada?](#header1)  
 [Why do you care?](#header2)  
-[Creating your Compute Canada account](#header3) 
-[ssh setup](#header4) 
+[Creating your Compute Canada account](#header3)  
+[ssh setup on Windows](#header4) 
   
 <a name="header1"/>
 
@@ -64,9 +64,9 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 <a name="header4"/>
 
-## ssh setup
+## ssh setup on Windows
 
-# Quick and dirty
+### Quick and dirty
 1. download putty 
 2.  open putty
 3.  under Host Name, type <username>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
@@ -76,7 +76,7 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 You're on Compute Canada!
 
-# Longer and better
+### Longer and better
 Now if you don't want to have to type anything at all in the future, you must follow a much longer set of instructions (but only the first time)
 
 1. download putty and puttygen
