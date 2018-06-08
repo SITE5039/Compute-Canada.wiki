@@ -131,7 +131,9 @@ These steps will also allow you to avoid typing \<username\>@graham.computecanad
 19. click on Load
 20. Click Open
 
-You should now be in on the Graham server and it should not have asked you for a password.
+You should now be on the Graham server and it should not have asked you for a password:
+
+![](https://github.com/SITE5039/Compute-Canada/blob/master/putty_capture.PNG)
 
 <a name="header5"/>
 
@@ -183,7 +185,9 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 7. ssh to graham  
 `ssh <username>@graham.computecanada.ca`
 
-You should now be in on the Graham server and it should not have asked you for a password.
+You should now be on the Graham server and it should not have asked you for a password:
+
+![](https://github.com/SITE5039/Compute-Canada/blob/master/Capture.PNG)
 
 <a name="sftp_setup_linux"/>
 
