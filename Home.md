@@ -207,7 +207,7 @@ print("Hello World")
 
 3. Name this file test.py
 4. Via putty cd to your project dir  
-`cd /home/\<username\>/projects/def-yymao/<username>`
+`cd /home/<username>/projects/def-yymao/<username>`
 5. Make your file executable  
 `chmod +x test.py`
 6. Run your file  
