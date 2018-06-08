@@ -148,7 +148,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 2. Create a file with this content  
 #!/usr/bin/env python3.6  
 print("Hello World")  
-<\br>
+
 3. Name this file test.py
 4. Open Graham via Putty
 5. cd to your project dir  
@@ -156,8 +156,8 @@ cd /home/\<username\>/projects/def-yymao/\<username\>
 6. Make your file executable  
 chmod +x test.py
 7. Run your file  
-./test.py
-<\br>
+./test.py  
+
 This should print  
 Hello World
 
