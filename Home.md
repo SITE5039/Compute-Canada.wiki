@@ -76,7 +76,7 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain why you are doing each step.
 
 ### Quick and dirty
-1. download putty 
+1. [download putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
 2.  open putty
 3.  under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
 4.  Click Open
@@ -93,7 +93,7 @@ Now if you don't want to have to type in \<username\>@graham.computecanada.ca ev
 Also, you need to follow these instructions if you want to mount your compute canada drive onto a Windows drive (next section).
 
 #### One time
-1. download putty and puttygen
+1. [download putty and puttygen](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (puttygen comes with putty package)
 2. open puttygen
 3. Click the "Generate" button. You will then be asked to move your mouse around to generate random data to be used to create the key.
 4. Save the "ssh-rsa blablabla" string (public key) that shows up on screen for use in later step
@@ -123,7 +123,7 @@ You should now be in on the Graham server and it should not have asked you for a
 
 <a name="ssh_setup_linux"/>
 
-## ssh setup on Linux
+## ssh setup on Linux/Mac
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
@@ -168,9 +168,10 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 <a name="sftp_setup_linux"/>
 
-## sftp mount on Linux
+## sftp mount on Linux/Mac
 
 ### one time
+install sshfs (You'll have to google it -- different steps depending on your OS)
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
