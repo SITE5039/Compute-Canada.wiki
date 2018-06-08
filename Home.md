@@ -3,6 +3,7 @@
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3)  
 [ssh setup on Windows](#header4) 
+[sftp mount on Windows](#header5)
   
 <a name="header1"/>
 
@@ -109,3 +110,9 @@ Now if you don't want to have to type in \<username\>@graham.computecanada.ca ev
 20. Click Open
 
 You should now be in on the Graham server and it should not have asked you for a password.
+
+<a name="header5"/>
+
+## sftp mount on Windows
+
+1. 
