@@ -150,7 +150,7 @@ You should now be in on the Graham server and it should not have asked you for a
 ## sftp mount on Windows
 
 <!---No link to Compute Canada because it is not an official recommendation. --->This will allow you to mount your compute canada drive on Windows. In other words, you will be able to see and edit your files as if they were on your computer. The alternatives to editing files on compute canada are messy.  
-</br>
+<br/>
 <!---The alternatives are X-forwarding (transfer the screen over the network, very slow), using a Linux shell-editor (very difficult unless you're experienced), or simply copying the files back and forth using sftp or globus (a workaround not a solution). --->
 
 1. Make sure to follow the [passwordless setup](#longer_is_better) instructions. Passwordless ssh is a prereq for the following instructions to work.
