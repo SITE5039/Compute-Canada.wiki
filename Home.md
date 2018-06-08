@@ -3,9 +3,9 @@
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3)  
 [ssh setup on Windows](#header4)  
-[ssh setup on Linux](#ssh_setup_linux)  
+[ssh setup on Mac/Linux](#ssh_setup_linux)  
 [sftp mount on Windows](#header5)  
-[sftp mount on Linux](#sftp_setup_linux)  
+[sftp mount on Mac/Linux](#sftp_setup_linux)  
 [Modules and Hello World Program](#header6)  
 [Job Launching](#header7)  
 [Linux Tutorial](#header8)  
@@ -123,7 +123,7 @@ You should now be in on the Graham server and it should not have asked you for a
 
 <a name="ssh_setup_linux"/>
 
-## ssh setup on Linux/Mac
+## ssh setup on Mac/Linux
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
@@ -168,7 +168,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 <a name="sftp_setup_linux"/>
 
-## sftp mount on Linux/Mac
+## sftp mount on Mac/Linux
 
 ### one time
 1. Make sure to follow the [ssh setup](#ssh_setup_linux) instructions. Passwordless ssh is a prereq for the following instructions to work.
@@ -231,7 +231,7 @@ Quick test:
 3. Run it  
 `./launch_sim.sh`  
 
-This should again, print  
+This should again, print the following output:  
 Hello World  
 
 For all the detail on launching jobs and other useful information about Graham, I highly recommend this [this Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
