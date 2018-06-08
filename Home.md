@@ -125,7 +125,7 @@ You should now be in on the Graham server and it should not have asked you for a
 
 ## ssh setup on Linux
 
-This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Windows/Linux. They also explain why you are doing each step.
+This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
 ### One time
 1. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
