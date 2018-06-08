@@ -5,6 +5,9 @@
 [ssh setup on Windows](#header4)  
 [sftp mount on Windows](#header5)  
 [Hello World Program](#header6)  
+[Job Launching](#header7)  
+[Linux Tutorial](#header8)  
+[Globus File Transfer](#header9)  
   
 <a name="header1"/>
 
@@ -139,43 +142,46 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 <a name="header6"/>
 
-## Create your directories in scratch and project
-
-Please make sure to create directories named of the format ymao or gperraul (first letter of first name and first letters of last name; max 8 characters)
-
-dirname=\<name of form ymao, gperraul\>
-cd /home/\<username\>/projects/def-yymao
-mkdir $dirname
-cd /home/\<username\>/scratch
-mkdir $dirname
-
 ## Hello World Program
 
-1. Under your project dir, create a file with this content
-#!/usr/bin/env python3.6
-print("Hello World")
-
-Name this file test.py
-
-2. Open Graham via Putty
-cd to your project dir
+1. Go to your project dir (/home/\<username\>/projects/def-yymao/\<username\>)
+2. Create a file with this content  
+#!/usr/bin/env python3.6  
+print("Hello World")  
+<\br>
+3. Name this file test.py
+4. Open Graham via Putty
+5. cd to your project dir  
+cd /home/\<username\>/projects/def-yymao/\<username\>
+6. Make your file executable  
 chmod +x test.py
+7. Run your file  
 ./test.py
-
-This should print
+<\br>
+This should print  
 Hello World
+
+<a name="header7"/>
 
 ## Job Launching
 
-Quick test run:
-copy /home/\<username\>/projects/def-yymao/common/launch_sim.sh to your project dir
-run it, ie type this command
+Quick test:
+1. cd to your project dir
+cd /home/\<username\>/projects/def-yymao/\<username\>
+2. Copy the test SLURM launch script to your project dir
+cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .
+3. Run it
 ./launch_sim.sh 
+
+This should again, print
+Hello World
 
 For all the detail on launching jobs and other useful information about Graham, I highly recommend this video: https://www.youtube.com/watch?v=IiAbxPZ3BHo
 
 Also excellent:
 https://docs.computecanada.ca/wiki/Running_jobs
+
+<a name="header8"/>
 
 ## Linux Tutorial
 
@@ -193,7 +199,9 @@ My takeaway on the tutorial:
 
 7. More advanced stuff. Skip it
 
-## Globus
+<a name="header9"/>
+
+## Globus File Transfer
 
 Globus is an important tool for transferring large files. If you find yourself in need of making large file transfers I highly recommend it as it provides interruption recovery and e-mails you when the transfer is done.
 https://docs.computecanada.ca/wiki/Globus
