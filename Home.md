@@ -171,7 +171,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 ## sftp mount on Linux/Mac
 
 ### one time
-install sshfs (You'll have to google it -- different steps depending on your OS)
+install sshfs (you'll have to google it -- different steps depending on your OS)  
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
