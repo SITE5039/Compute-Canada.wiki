@@ -185,7 +185,7 @@ Hello World
 ## Job Launching
 
 Quick test:
-1. cd to your project dir
+1. cd to your project dir  
 cd /home/\<username\>/projects/def-yymao/\<username\>
 2. Copy the test SLURM launch script to your project dir  
 cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .
