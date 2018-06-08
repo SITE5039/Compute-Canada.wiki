@@ -191,8 +191,7 @@ If you need to use any available module, type
 To see what modules you have loaded, type  
 `module list`  
 
-For a much more detailed discussion of modules: 
-https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  
+For a much more detailed discussion of modules visit [Compute Canada's wiki](https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  )  
 
 For our Hello World program we will use python 3.6.  
 
