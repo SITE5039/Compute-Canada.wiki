@@ -32,9 +32,9 @@ Below are the specs for the Cedar and Graham clusters
 
 ![](https://github.com/SITE5039/Compute-Canada/blob/master/Capture1.PNG)
 
-Here and here you can find general information about the Compute Canada clusters/infrastructure.
+[Here](https://docs.computecanada.ca/mediawiki/images/8/83/General_info.pdf) and [here](https://www.computecanada.ca/wp-content/uploads/2015/02/161125-Tech_Brief_PROOF_2016_EN_05.pdf) you can find general information about the Compute Canada clusters/infrastructure.
 
-The Compute Canada wiki is an excellent/comprehensive source of information about Compute Canada. It includes video tutorials and much, much more -- I highly encourage you to have a look.
+The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Compute_Canada_Documentation) is an excellent/comprehensive source of information about Compute Canada. It includes video tutorials and much, much more -- I highly encourage you to have a look.
 
 <a name="header2"/>
 
@@ -192,7 +192,7 @@ If you need to use any available module, type
 To see what modules you have loaded, type  
 `module list`  
 
-For a much more detailed discussion of modules visit [Compute Canada's wiki](https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  )  
+For a much more detailed discussion of modules visit [Compute Canada's Using Modules wiki](https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  )  
 
 For our Hello World program we will use python 3.6.  
 
@@ -236,7 +236,7 @@ Hello World
 
 For all the detail on launching jobs and other useful information about Graham, I highly recommend this [this Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
 
-The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Running_jobs) is also excellent.
+The [Compute Canada wiki on running jobs](https://docs.computecanada.ca/wiki/Running_jobs) is also excellent.
 
 <a name="header8"/>
 
@@ -261,6 +261,6 @@ My takeaway from the tutorial:
 
 Globus is an important tool for transferring large files. If you find yourself in need of making large file transfers I highly recommend it as it provides interruption recovery and e-mails you when the transfer is done.
 
-The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Globus) explains how to set it up and use it.
+The [Compute Canada wiki on Globus](https://docs.computecanada.ca/wiki/Globus) explains how to set it up and use it.
 
 Caveat: Globus does not currently work over the eduroam wireless network (due to the firewall). You need to either use it on your home (or other) network, or be plugged in on campus via ethernet. Alternatively, you could use a VPN on campus.
