@@ -17,7 +17,7 @@
   
 <a name="header1"/>
 
-## What is Compute Canada?
+# What is Compute Canada?
 Compute Canada is an infrastructure of "supercomputers": four clusters with lots of CPUs/GPUs designed for high performance computing each hosted by a different Canadian university.
 
 The names of the clusters are:
@@ -42,7 +42,7 @@ The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Compute_Canada_Docu
 
 <a name="header2"/>
 
-## Why do you care?
+# Why do you care?
 My understanding is that most (all?) of you are doing thesis work related to machine learning. Most machine learning algorithms require a heavy amount of RAM and CPU resources, and are highly parallelizable.
 
 This means that machine learning algorithms are prime targets for acceleration via high performance computing resources -- whether via high RAM, many-core, or GPUs.
@@ -55,7 +55,7 @@ As a side benefit, the tools you will learn may be useful on the job market -- a
 
 <a name="header3"/>
 
-## Creating your Compute Canada account
+# Creating your Compute Canada account
 To get access to the Compute Canada clusters you need to get a Compute Canada account.
 
 This is easy but the process of confirmation takes a few days.
@@ -75,19 +75,19 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 <a name="ssh_sftp"/>
 
-## Setting up ssh and sftp
+# Setting up ssh and sftp
 
 <a name="ssh_windows"/>
 
-### On Windows
+## On Windows
 
 <a name="header4"/>
 
-#### ssh setup on Windows
+### ssh setup on Windows
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain why you are doing each step.
 
-##### Test Run
+#### Test Run
 1. [download putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
 2.  open putty
 3.  under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
@@ -99,12 +99,12 @@ You're on Compute Canada!
 
 <a name="longer_is_better"/>
 
-##### Complete instructions (passwordless setup)
+#### Complete instructions (passwordless setup)
 You will need to follow this longer set of instructions if you want to mount your compute canada drive onto a [Windows](#header5) or [Linux/Mac](#header6) drive (highly recommended).
 
 These steps will also allow you to avoid typing \<username\>@graham.computecanada.ca every time you log in, and avoid having to type in your password.
 
-###### One time
+##### One time
 1. [download putty and puttygen](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (puttygen comes with putty package)
 2. open puttygen
 3. Click the "Generate" button. You will then be asked to move your mouse around to generate random data to be used to create the key.
@@ -125,7 +125,7 @@ These steps will also allow you to avoid typing \<username\>@graham.computecanad
 `echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`  
 16. Now, close your putty terminal. 
 
-###### Every time
+##### Every time
 17. Re-open putty.
 18. Under Saved Sessions click on Graham
 19. click on Load
@@ -135,7 +135,7 @@ You should now be in on the Graham server and it should not have asked you for a
 
 <a name="header5"/>
 
-#### sftp mount on Windows
+### sftp mount on Windows
 
 <!---No link to Compute Canada because it is not an official recommendation. --->This will allow you to mount your compute canada drive on Windows. In other words, you will be able to see and edit your files as if they were on your computer. The alternatives to editing files on compute canada are messy.  
 <br/>
@@ -159,15 +159,15 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 <a name="ssh_linux"/>
 
-### On Mac/Linux
+## On Mac/Linux
 
 <a name="ssh_setup_linux"/>
 
-#### ssh setup on Mac/Linux
+### ssh setup on Mac/Linux
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
-##### One time
+#### One time
 1. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
 `ssh-keygen -b 2048 -t rsa`  
 2. Copy the contents of your ~/.ssh/id_rsa.pub file ("ssh-rsa blablabla")
@@ -179,7 +179,7 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 `echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`
 6. exit out of your ssh session (type exit)
 
-##### Every time
+#### Every time
 7. ssh to graham  
 `ssh <username>@graham.computecanada.ca`
 
@@ -187,21 +187,21 @@ You should now be in on the Graham server and it should not have asked you for a
 
 <a name="sftp_setup_linux"/>
 
-#### sftp mount on Mac/Linux
+### sftp mount on Mac/Linux
 
-##### one time
+#### one time
 1. Make sure to follow the [ssh setup](#ssh_setup_linux) instructions. Passwordless ssh is a prereq for the following instructions to work.
 2. install sshfs (you'll have to google it -- different steps depending on your OS)  
 3. Create the mount directory on your laptop:  
 `mkdir /mnt/graham`
 
-##### every time (perhaps added to a script to make life easier)
+#### every time (perhaps added to a script to make life easier)
 Run this command to mount:  
 `sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> /mnt/graham`
 
 <a name="header6"/>
 
-## Modules and Hello World Program
+# Modules and Hello World Program
 To see what programs are available on Compute Canada, type  
 `module avail`  
 
@@ -240,7 +240,7 @@ Hello World
 
 <a name="header7"/>
 
-## Job Launching
+# Job Launching
 
 Quick test:
 1. cd to your project dir  
@@ -259,7 +259,7 @@ The [Compute Canada wiki on running jobs](https://docs.computecanada.ca/wiki/Run
 
 <a name="header8"/>
 
-## Linux Tutorial
+# Linux Tutorial
 
 [Compute Canada's wiki on using Linux](https://docs.computecanada.ca/wiki/Linux_introduction) is an excellent starting point and will give you immediate working knowledge.
 
@@ -278,7 +278,7 @@ My takeaway from the latter tutorial:
 
 <a name="header9"/>
 
-## Globus File Transfer
+# Globus File Transfer
 
 Globus is an important tool for transferring large files. If you find yourself in need of making large file transfers I highly recommend it as it provides interruption recovery and e-mails you when the transfer is done.
 
