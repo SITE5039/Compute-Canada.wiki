@@ -101,7 +101,7 @@ These steps will also allow you to avoid typing \<username\>@graham.computecanad
 6. Click Ok (or X button, I forget) to get out of puttygen
 7. open putty
 8.  go to Connection->SSH->Auth and clicking the "Browse" button to find the private key file you saved in step 5 
-9. under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
+9. under Host Name, type \<username\>@graham.computecanada.ca
 10. go back to Session->Saved Session and type graham. Then click save
 11. Click Open
 12. The first time, it will probably ask you if you trust the connection. Click yes
