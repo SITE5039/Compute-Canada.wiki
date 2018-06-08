@@ -104,7 +104,7 @@ You will need to follow this longer set of instructions if you want to mount you
 
 These steps will also allow you to avoid typing \<username\>@graham.computecanada.ca every time you log in, and avoid having to type in your password.
 
-##### One time
+##### First time
 1. [download putty and puttygen](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (puttygen comes with putty package)
 2. open puttygen
 3. Click the "Generate" button. You will then be asked to move your mouse around to generate random data to be used to create the key.
@@ -125,7 +125,7 @@ These steps will also allow you to avoid typing \<username\>@graham.computecanad
 `echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`  
 16. Now, close your putty terminal. 
 
-##### Every time
+##### Every subsequent time
 17. Re-open putty.
 18. Under Saved Sessions click on Graham
 19. click on Load
@@ -167,7 +167,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
-#### One time
+#### First time
 1. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
 `ssh-keygen -b 2048 -t rsa`  
 2. Copy the contents of your ~/.ssh/id_rsa.pub file ("ssh-rsa blablabla")
@@ -179,7 +179,7 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 `echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`
 6. exit out of your ssh session (type exit)
 
-#### Every time
+#### Every subsequent time
 7. ssh to graham  
 `ssh <username>@graham.computecanada.ca`
 
@@ -189,13 +189,13 @@ You should now be in on the Graham server and it should not have asked you for a
 
 ### sftp mount on Mac/Linux
 
-#### one time
+#### First time
 1. Make sure to follow the [ssh setup](#ssh_setup_linux) instructions. Passwordless ssh is a prereq for the following instructions to work.
 2. install sshfs (you'll have to google it -- different steps depending on your OS)  
 3. Create the mount directory on your laptop:  
 `mkdir /mnt/graham`
 
-#### every time (perhaps added to a script to make life easier)
+#### Every subsequent time (perhaps added to a script to make life easier)
 Run this command to mount:  
 `sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> /mnt/graham`
 
