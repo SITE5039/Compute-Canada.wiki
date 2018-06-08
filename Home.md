@@ -118,7 +118,7 @@ These steps will also allow you to avoid typing \<username\>@graham.computecanad
 11. Click Open
 12. The first time, it will probably ask you if you trust the connection. Click yes
 13. A terminal should open and it should prompt you for a password. This is your Compute Canada password you used to set up your account.
-14. type this command, and if it asks you for a passphrase just press enter (note that IT guys would yell if they saw an empty passphrase because its supposedly unsafe -- but it will save you typing in the future. If you want to be safe use a passphrase)  
+14. type this command, and if it asks you for a passphrase just press enter  
 `ssh-keygen -b 2048 -t rsa`
 15.  type these command but replace "ssh-rsa blablabla" with the string you saved in step 4:  
 `echo "" >> ~/.ssh/authorized_keys`  
