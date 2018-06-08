@@ -177,7 +177,7 @@ chmod +x test.py
 6. Run your file  
 ./test.py  
 
-This should be printed to the putty console window
+This should be printed to the putty console window  
 Hello World
 
 <a name="header7"/>
@@ -187,34 +187,34 @@ Hello World
 Quick test:
 1. cd to your project dir
 cd /home/\<username\>/projects/def-yymao/\<username\>
-2. Copy the test SLURM launch script to your project dir
+2. Copy the test SLURM launch script to your project dir  
 cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .
-3. Run it
+3. Run it  
 ./launch_sim.sh 
 
-This should again, print
-Hello World
+This should again, print  
+Hello World  
 
-For all the detail on launching jobs and other useful information about Graham, I highly recommend this video: https://www.youtube.com/watch?v=IiAbxPZ3BHo
+For all the detail on launching jobs and other useful information about Graham, I highly recommend this video:   https://www.youtube.com/watch?v=IiAbxPZ3BHo  
 
-Also excellent:
+Also excellent:  
 https://docs.computecanada.ca/wiki/Running_jobs
 
 <a name="header8"/>
 
 ## Linux Tutorial
 
-I highly recommend this tutorial
+I highly recommend this tutorial  
 http://www.ee.surrey.ac.uk/Teaching/Unix/
 
-My takeaway on the tutorial:
-1-3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.
+My takeaway on the tutorial:  
+1-3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.  
 
-4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.
+4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.  
 
-5. Very relevant, but a shade more advanced. You can live without these commands for a while, but eventually you will need them. I would read diagonally and come back to it later when you find a need for these.
+5. Very relevant, but a shade more advanced. You can live without these commands for a while, but eventually you will need them. I would read diagonally and come back to it later when you find a need for these.  
 
-6. Read the "find" and "history" commands, which are very important. The rest are more advanced commands I hardly ever use. "find" is actually one of the most important commands of all, and history is important too. I'm not sure why they bunched these two pearls with more obscure commands. Spend the time to read "find" and "history" but skip the rest.
+6. Read the "find" and "history" commands, which are very important. The rest are more advanced commands I hardly ever use. "find" is actually one of the most important commands of all, and history is important too. I'm not sure why they bunched these two pearls with more obscure commands. Spend the time to read "find" and "history" but skip the rest.  
 
 7. More advanced stuff. Skip it
 
