@@ -176,6 +176,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
+Run this command to mount:  
 `sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> /mnt/graham`
 
 <a name="header6"/>
