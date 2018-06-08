@@ -73,7 +73,7 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 ## ssh setup on Windows
 
-This is a much condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain why you are doing each step.
+This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain why you are doing each step.
 
 ### Quick and dirty
 1. download putty 
@@ -125,7 +125,25 @@ You should now be in on the Graham server and it should not have asked you for a
 
 ## ssh setup on Linux
 
+This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Windows/Linux. They also explain why you are doing each step.
 
+### One time
+1. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
+`ssh-keygen -b 2048 -t rsa`  
+2. Copy the contents of your ~/.ssh/id_rsa.pub file ("ssh-rsa blablabla")
+3. ssh to graham  
+ssh \<username\>@graham.computecanada.ca
+4. When prompted enter the Compute Canada password you used to set up your account.
+5. type these command but replace "ssh-rsa blablabla" with the string you saved in step 2:  
+`echo "" >> ~/.ssh/authorized_keys`  
+`echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`
+6. exit out of your ssh session (type exit)
+
+### Every time
+7. ssh to graham  
+ssh \<username\>@graham.computecanada.ca
+
+You should now be in on the Graham server and it should not have asked you for a password.
 
 <a name="header5"/>
 
@@ -152,19 +170,23 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 ## sftp mount on Linux
 
+### one time
+`mkdir /mnt/graham`
 
+### every time (perhaps added to a script to make life easier)
+`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" \<username\>@graham.computecanada.ca:/home/\<username\> /mnt/graham`
 
 <a name="header6"/>
 
 ## Modules and Hello World Program
 To see what programs are available on Compute Canada, type  
-module avail  
+`module avail`  
 
 If you need to use any available module, type  
-module load \<module name\>  
+`module load` \<module name\>  
 
 To see what modules you have loaded, type  
-module list  
+`module list`  
 
 For a much more detailed discussion of modules: 
 https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  
@@ -175,7 +197,7 @@ First we run module avail to see if python 3.6 is available. In the output we se
    python/3.6.3              (L,t,3:3.6)  
 
 So we run  
-module load python/3.6.3  
+`module load python/3.6.3`  
 
 Next we create our Hello World program and run it:  
 1. Via your windows mounted drive go to your project dir (/home/\<username\>/projects/def-yymao/\<username\>)
@@ -185,11 +207,11 @@ print("Hello World")
 
 3. Name this file test.py
 4. Via putty cd to your project dir  
-cd /home/\<username\>/projects/def-yymao/\<username\>
+`cd /home/\<username\>/projects/def-yymao/\<username\>`
 5. Make your file executable  
-chmod +x test.py
+`chmod +x test.py`
 6. Run your file  
-./test.py  
+`./test.py`  
 
 This should be printed to the putty console window  
 Hello World
@@ -200,11 +222,11 @@ Hello World
 
 Quick test:
 1. cd to your project dir  
-cd /home/\<username\>/projects/def-yymao/\<username\>
+`cd /home/\<username\>/projects/def-yymao/\<username\>`
 2. Copy the test SLURM launch script to your project dir  
-cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .
+`cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .`
 3. Run it  
-./launch_sim.sh 
+`./launch_sim.sh `
 
 This should again, print  
 Hello World  
