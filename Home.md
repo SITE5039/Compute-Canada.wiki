@@ -208,7 +208,7 @@ I highly recommend this tutorial
 http://www.ee.surrey.ac.uk/Teaching/Unix/
 
 My takeaway on the tutorial:  
-1-3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.  
+1.-3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.  
 
 4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.  
 
