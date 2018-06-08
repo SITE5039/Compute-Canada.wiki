@@ -252,7 +252,7 @@ Quick test:
 2. Copy the test SLURM launch script to your project dir  
 `cp /home/<username>/projects/def-yymao/common/launch_sim.sh .`
 3. Run it  
-`./launch_sim.sh`  
+`srun launch_sim.sh`  
 
 This should again, print the following output:  
 Hello World  
