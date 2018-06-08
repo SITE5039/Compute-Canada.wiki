@@ -14,7 +14,7 @@
 <a name="header1"/>
 
 ## What is Compute Canada?
-Compute Canada is an infrastructure of "supercomputers":: four clusters with lots of CPUs/GPUs designed for high performance computing each hosted by a different Canadian university.
+Compute Canada is an infrastructure of "supercomputers": four clusters with lots of CPUs/GPUs designed for high performance computing each hosted by a different Canadian university.
 
 The names of the clusters are:
 * Arbutus: hosted by U of Victoria
