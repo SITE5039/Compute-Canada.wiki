@@ -206,7 +206,7 @@ To see what programs are available on Compute Canada, type
 `module avail`  
 
 If you need to use any available module, type  
-`module load` \<module name\>  
+`module load <module name>`  
 
 To see what modules you have loaded, type  
 `module list`  
