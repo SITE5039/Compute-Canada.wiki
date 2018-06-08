@@ -3,7 +3,9 @@
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3)  
 [ssh setup on Windows](#header4)  
+[ssh setup on Linux](#ssh_setup_linux)  
 [sftp mount on Windows](#header5)  
+[sftp mount on Linux](#sftp_setup_linux)  
 [Modules and Hello World Program](#header6)  
 [Job Launching](#header7)  
 [Linux Tutorial](#header8)  
@@ -119,6 +121,12 @@ Also, you need to follow these instructions if you want to mount your compute ca
 
 You should now be in on the Graham server and it should not have asked you for a password.
 
+<a name="ssh_setup_linux"/>
+
+## ssh setup on Linux
+
+
+
 <a name="header5"/>
 
 ## sftp mount on Windows
@@ -139,6 +147,12 @@ No link to Compute Canada because it is not an official recommendation. However,
 12. Click Connect
 
 Now you should be able to navigate to the D: (or whichever you picked) drive on Windows and see all your Compute Canada files. Open text files with the editor of your choice!
+
+<a name="sftp_setup_linux"/>
+
+## sftp mount on Linux
+
+
 
 <a name="header6"/>
 
@@ -208,7 +222,7 @@ I highly recommend this tutorial
 http://www.ee.surrey.ac.uk/Teaching/Unix/
 
 My takeaway on the tutorial:  
-1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.  
+1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
 
 4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.  
 
