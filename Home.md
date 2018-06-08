@@ -2,9 +2,9 @@
 [What is Compute Canada?](#header1)  
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3)  
-[ssh setup on Windows](#header4) 
+[ssh setup on Windows](#header4)  
 [sftp mount on Windows](#header5)  
-[Hello World Program](#header6)
+[Hello World Program](#header6)  
   
 <a name="header1"/>
 
