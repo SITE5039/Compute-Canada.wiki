@@ -100,7 +100,7 @@ You're on Compute Canada!
 <a name="longer_is_better"/>
 
 #### Complete instructions (passwordless setup)
-You will need to follow this longer set of instructions if you want to mount your compute canada drive onto a [Windows](#header5) or [Linux/Mac](#header6) drive (highly recommended).
+You will need to follow this longer set of instructions if you want to mount your compute canada drive onto a [Windows](#header5) or [Linux/Mac](#sftp_setup_linux) drive (highly recommended).
 
 These steps will also allow you to avoid typing \<username\>@graham.computecanada.ca every time you log in, and avoid having to type in your password.
 
