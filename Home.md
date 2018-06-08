@@ -101,7 +101,7 @@ Also, you need to follow these instructions if you want to mount your compute ca
 6. Click Ok (or X button, I forget) to get out of puttygen
 7. open putty
 8.  go to Connection->SSH->Auth and clicking the "Browse" button to find the private key file you saved in step 5 
-9. under Host Name, type <username>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
+9. under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
 10. go back to Session->Saved Session and type graham. Then click save
 11. Click Open
 12. The first time, it will probably ask you if you trust the connection. Click yes
@@ -174,7 +174,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
-`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/\<username\> /mnt/graham`
+`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> /mnt/graham`
 
 <a name="header6"/>
 
@@ -207,7 +207,7 @@ print("Hello World")
 
 3. Name this file test.py
 4. Via putty cd to your project dir  
-`cd /home/\<username\>/projects/def-yymao/\<username\>`
+`cd /home/\<username\>/projects/def-yymao/<username>`
 5. Make your file executable  
 `chmod +x test.py`
 6. Run your file  
@@ -222,11 +222,11 @@ Hello World
 
 Quick test:
 1. cd to your project dir  
-`cd /home/\<username\>/projects/def-yymao/\<username\>`
+`cd /home/<username>/projects/def-yymao/<username>`
 2. Copy the test SLURM launch script to your project dir  
-`cp /home/\<username\>/projects/def-yymao/common/launch_sim.sh .`
+`cp /home/<username>/projects/def-yymao/common/launch_sim.sh .`
 3. Run it  
-`./launch_sim.sh `
+`./launch_sim.sh`  
 
 This should again, print  
 Hello World  
