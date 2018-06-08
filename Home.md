@@ -75,7 +75,7 @@ You will then get a confirmation e-mail, followed by a verification of your acco
 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options: alternatives to Putty, and setup in Mac/Linux. They also explain why you are doing each step.
 
-### Quick and dirty
+### Test Run
 1. [download putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) 
 2.  open putty
 3.  under Host Name, type \<username\>@graham.computecanada.ca (Note: your username is not your CCI, like abc-123, nor a CCRI like abc-123-01, nor your email address)
@@ -87,10 +87,10 @@ You're on Compute Canada!
 
 <a name="longer_is_better"/>
 
-### Longer and better
-Now if you don't want to have to type in \<username\>@graham.computecanada.ca every time you log in, and if you don't want to have to type in your password, you can follow this longer set of instructions.
+### Complete instructions (passwordless setup)
+You will need to follow this longer set of instructions if you want to mount your compute canada drive onto a [Windows](#header5) or [Linux/Mac](#header6) drive (highly recommended).
 
-Also, you need to follow these instructions if you want to mount your compute canada drive onto a Windows drive (next section).
+These steps will also allow you to avoid typing \<username\>@graham.computecanada.ca every time you log in, and avoid having to type in your password.
 
 #### One time
 1. [download putty and puttygen](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) (puttygen comes with putty package)
@@ -151,7 +151,7 @@ You should now be in on the Graham server and it should not have asked you for a
 
 <!---No link to Compute Canada because it is not an official recommendation. --->This will allow you to mount your compute canada drive on Windows. In other words, you will be able to see and edit your files as if they were on your computer. The alternatives to editing files on compute canada are messy. <!---The alternatives are X-forwarding (transfer the screen over the network, very slow), using a Linux shell-editor (very difficult unless you're experienced), or simply copying the files back and forth using sftp or globus (a workaround not a solution). --->
 
-1. Make sure to follow the [Longer is better](#longer_is_better) steps. This section will only work if you successfully got ssh to be passwordless.
+1. Make sure to follow the [passwordless setup](#longer_is_better) instructions. Passwordless ssh is a prereq for the following instructions to work.
 2. Open puttygen
 3. Click Load and select your private key (eg computecanada.ppk)
 4. Under Conversion select Export OpenSSH key.
