@@ -239,7 +239,7 @@ print("Hello World")
 6. Run your file  
 `./test.py`  
 
-This should be printed to the putty console window  
+This should be printed to the putty console window:  
 Hello World
 
 <a name="header7"/>
