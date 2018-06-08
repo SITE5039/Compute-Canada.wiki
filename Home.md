@@ -3,7 +3,8 @@
 [Why do you care?](#header2)  
 [Creating your Compute Canada account](#header3)  
 [ssh setup on Windows](#header4) 
-[sftp mount on Windows](#header5)
+[sftp mount on Windows](#header5)  
+[Hello World Program](#header6)
   
 <a name="header1"/>
 
@@ -79,8 +80,12 @@ This is a much condensed version of the [Compute Canada ssh instructions](https:
 
 You're on Compute Canada!
 
+<a name="longer_is_better"/>
+
 ### Longer and better
 Now if you don't want to have to type in \<username\>@graham.computecanada.ca every time you log in, and if you don't want to have to type in your password, you can follow this longer set of instructions.
+
+Also, you need to follow these instructions if you want to mount your compute canada drive onto a Windows drive (next section).
 
 #### One time
 1. download putty and puttygen
@@ -115,4 +120,23 @@ You should now be in on the Graham server and it should not have asked you for a
 
 ## sftp mount on Windows
 
-1. 
+No link to Compute Canada because it is not an official recommendation. However, this will make your life much easier. It will allow you to mount your compute canada drive on Windows. In other words, you will be able to see and edit your files as if they were on your computer. The alternatives are X-forwarding (transfer the screen over the network, very slow), using a Linux shell-editor (very difficult unless you're experienced), or simply copying the files back and forth using sftp or globus.
+
+1. Make sure to follow the [Longer is better](#longer_is_better) steps. This section will only work if you successfully got ssh to be passwordless.
+2. Open puttygen
+3. Click Load and select your private key (eg computecanada.ppk)
+4. Under Conversion select Export OpenSSH key.
+5. Save your OpenSSH private key with a meaningful name (eg computecanada_rsa)
+6. Download SFTP Net Drive: https://www.nsoftware.com/netdrive/sftp/download.aspx
+7. Open SFTP Net Drive
+8. Create a profile called Graham with hostname graham.computecanada.ca
+9. Under username add your compute canada username
+10. Under Key browse to the OpenSSH private key you saved in step 5
+11. Pick a free drive you wish to mount to (eg typically D: is unused)
+12. Click Connect
+
+Now you should be able to navigate to the D: (or whichever you picked) drive on Windows and see all your Compute Canada files. Open text files with the editor of your choice!
+
+<a name="header6"/>
+
+## Hello World Program
