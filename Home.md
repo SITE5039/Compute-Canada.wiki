@@ -171,8 +171,9 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 ## sftp mount on Linux/Mac
 
 ### one time
-1. install sshfs (you'll have to google it -- different steps depending on your OS)  
-2. Create the mount directory on your laptop:  
+1. Make sure to follow the [ssh setup](#ssh_setup_linux) instructions. Passwordless ssh is a prereq for the following instructions to work.
+2. install sshfs (you'll have to google it -- different steps depending on your OS)  
+3. Create the mount directory on your laptop:  
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
