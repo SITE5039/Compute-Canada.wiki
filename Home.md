@@ -270,14 +270,14 @@ The [Compute Canada wiki on running jobs](https://docs.computecanada.ca/wiki/Run
 For a larger set of commands still geared for a beginner I highly recommend [this tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/).
 
 My takeaway from the latter tutorial:  
-1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
+1 to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
 <br/>
 4. Also critical, except the "whatis" and "apropos" commands, which are still useful but you can live without. The rest of the commands are just as important (or almost) as those in sections 1-3.  
-
+<br/>
 5. Very relevant, but a shade more advanced. You can live without these commands for a while, but eventually you will need them. I would read diagonally and come back to it later when you find a need for these.  
-
+<br/>
 6. Read the "find" and "history" commands, which are very important. The rest are more advanced commands I hardly ever use. "find" is actually one of the most important commands of all, and history is important too. I'm not sure why they bunched these two pearls with more obscure commands. Spend the time to read "find" and "history" but skip the rest.  
-
+<br/>
 7. More advanced stuff. Skip it
 
 <a name="header9"/>
