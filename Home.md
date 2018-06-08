@@ -143,27 +143,27 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 <a name="header6"/>
 
 ## Modules and Hello World Program
-To see what programs are available on Compute Canada, type
-module avail
+To see what programs are available on Compute Canada, type  
+module avail  
 
-If you need to use any available module, type
-module load \<module name\>
+If you need to use any available module, type  
+module load \<module name\>  
 
-To see what modules you have loaded, type
-module list
+To see what modules you have loaded, type  
+module list  
 
 For a much more detailed discussion of modules: 
-https://docs.computecanada.ca/wiki/Utiliser_des_modules/en
+https://docs.computecanada.ca/wiki/Utiliser_des_modules/en  
 
-For our Hello World program we will use python 3.6.
+For our Hello World program we will use python 3.6.  
 
-First we run module avail to see if python 3.6 is available. In the output we see
-   python/3.6.3              (L,t,3:3.6)
+First we run module avail to see if python 3.6 is available. In the output we see  
+   python/3.6.3              (L,t,3:3.6)  
 
-So we run
-module load python/3.6.3
+So we run  
+module load python/3.6.3  
 
-Next we create our Hello World program and run it:
+Next we create our Hello World program and run it:  
 1. Via your windows mounted drive go to your project dir (/home/\<username\>/projects/def-yymao/\<username\>)
 2. Create a file with this content  
 #!/usr/bin/env python3.6  
