@@ -232,17 +232,15 @@ Quick test:
 This should again, print  
 Hello World  
 
-For all the detail on launching jobs and other useful information about Graham, I highly recommend this video:   https://www.youtube.com/watch?v=IiAbxPZ3BHo  
+For all the detail on launching jobs and other useful information about Graham, I highly recommend this [this Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
 
-Also excellent:  
-https://docs.computecanada.ca/wiki/Running_jobs
+The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Running_jobs) is also excellent.
 
 <a name="header8"/>
 
 ## Linux Tutorial
 
-I highly recommend this tutorial  
-http://www.ee.surrey.ac.uk/Teaching/Unix/
+I highly recommend [this tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/).
 
 My takeaway on the tutorial:  
 1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
@@ -260,6 +258,7 @@ My takeaway on the tutorial:
 ## Globus File Transfer
 
 Globus is an important tool for transferring large files. If you find yourself in need of making large file transfers I highly recommend it as it provides interruption recovery and e-mails you when the transfer is done.
-https://docs.computecanada.ca/wiki/Globus
+
+The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Globus) explains how to set it up and use it.
 
 Caveat: Globus does not currently work over the eduroam wireless network (due to the firewall). You need to either use it on your home (or other) network, or be plugged in on campus via ethernet. Alternatively, you could use a VPN on campus.
