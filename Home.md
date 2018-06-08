@@ -132,7 +132,7 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 `ssh-keygen -b 2048 -t rsa`  
 2. Copy the contents of your ~/.ssh/id_rsa.pub file ("ssh-rsa blablabla")
 3. ssh to graham  
-`ssh \<username\>@graham.computecanada.ca`
+`ssh <username>@graham.computecanada.ca`
 4. When prompted enter the Compute Canada password you used to set up your account.
 5. type these command but replace "ssh-rsa blablabla" with the string you saved in step 2:  
 `echo "" >> ~/.ssh/authorized_keys`  
@@ -141,7 +141,7 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 
 ### Every time
 7. ssh to graham  
-`ssh \<username\>@graham.computecanada.ca`
+`ssh <username>@graham.computecanada.ca`
 
 You should now be in on the Graham server and it should not have asked you for a password.
 
@@ -174,7 +174,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 `mkdir /mnt/graham`
 
 ### every time (perhaps added to a script to make life easier)
-`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" \<username\>@graham.computecanada.ca:/home/\<username\> /mnt/graham`
+`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/\<username\> /mnt/graham`
 
 <a name="header6"/>
 
