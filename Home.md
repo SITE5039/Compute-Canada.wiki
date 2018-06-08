@@ -56,7 +56,7 @@ To get access to the Compute Canada clusters you need to get a Compute Canada ac
 
 This is easy but the process of confirmation takes a few days.
 
-Fill out the application form here: https://ccdb.computecanada.ca/account_application
+Fill out the application form [here](https://ccdb.computecanada.ca/account_application).
 
 Most fields are obvious, but a few are not:
 
@@ -156,7 +156,7 @@ You should now be in on the Graham server and it should not have asked you for a
 3. Click Load and select your private key (eg computecanada.ppk)
 4. Under Conversion select Export OpenSSH key.
 5. Save your OpenSSH private key with a meaningful name (eg computecanada_rsa)
-6. Download SFTP Net Drive: https://www.nsoftware.com/netdrive/sftp/download.aspx
+6. [Download](https://www.nsoftware.com/netdrive/sftp/download.aspx) SFTP Net Drive.
 7. Open SFTP Net Drive
 8. Create a profile called Graham with hostname graham.computecanada.ca
 9. Under username add your compute canada username
