@@ -139,4 +139,30 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 
 <a name="header6"/>
 
+## Create your directories in scratch and project
+
+
+
 ## Hello World Program
+
+Create a file with this content in your favorite editor
+
+## Job Launching
+https://docs.computecanada.ca/wiki/Running_jobs
+
+https://www.youtube.com/watch?v=IiAbxPZ3BHo
+
+## Linux Tutorial
+
+I highly recommend this tutorial
+http://www.ee.surrey.ac.uk/Teaching/Unix/
+
+1-3. Critical. These sections cover literally all the commands I heavily use in Linux, and it looks really well explained (I just scanned the explanations). It took me years to learn these one by one because I never had a tutorial like this. It's really worth spending the time to read carefully and understand.
+
+4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.
+
+5. Very relevant, but a shade more advanced. You can live without these commands for a while, but eventually you will need them. I would read diagonally and come back to it later when you find a need for these.
+
+6. Read the "find" and "history" commands, which are very important. The rest are more advanced commands I hardly ever use. "find" is actually one of the most important commands of all, and history is important too. I'm not sure why they bunched these two pearls with more obscure commands. Spend the time to read "find" and "history" but skip the rest.
+
+7. More advanced stuff. Skip it
