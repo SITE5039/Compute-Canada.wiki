@@ -244,7 +244,7 @@ The [Compute Canada wiki](https://docs.computecanada.ca/wiki/Running_jobs) is al
 
 I highly recommend [this tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/).
 
-My takeaway on the tutorial:  
+My takeaway from the tutorial:  
 1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
 
 4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.  
