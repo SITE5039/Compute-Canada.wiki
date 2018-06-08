@@ -242,12 +242,14 @@ The [Compute Canada wiki on running jobs](https://docs.computecanada.ca/wiki/Run
 
 ## Linux Tutorial
 
-I highly recommend [this tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/).
+[Compute Canada's wiki on using Linux](https://docs.computecanada.ca/wiki/Linux_introduction) is an excellent starting point and will give you immediate working knowledge.
 
-My takeaway from the tutorial:  
+For a larger set of commands still geared for a beginner I highly recommend [this tutorial](http://www.ee.surrey.ac.uk/Teaching/Unix/).
+
+My takeaway from the latter tutorial:  
 1. to 3. Critical. These sections cover all the commands I heavily use in Linux, and it looks really well explained. It's really worth spending the time to read carefully and understand.  
 
-4. Also critical, except the "whatis" and "apropos" commands, which you can skip. The rest of the commands are just as important (or almost) as those in sections 1-3.  
+4. Also critical, except the "whatis" and "apropos" commands, which are still useful but you can live without. The rest of the commands are just as important (or almost) as those in sections 1-3.  
 
 5. Very relevant, but a shade more advanced. You can live without these commands for a while, but eventually you will need them. I would read diagonally and come back to it later when you find a need for these.  
 
