@@ -170,7 +170,7 @@ Now you should be able to navigate to the D: (or whichever you picked) drive on 
 This is a condensed version of the [Compute Canada ssh instructions](https://docs.computecanada.ca/wiki/SSH). Their instructions, however, cover more options. They also explain why you are doing each step.
 
 #### First time
-1. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
+1. Open Terminal. If you do not already have a ~/.ssh directory, run this command (just press enter if it asks to create a passphrase)  
 `ssh-keygen -b 2048 -t rsa`  
 2. Copy the contents of your ~/.ssh/id_rsa.pub file ("ssh-rsa blablabla")
 3. ssh to graham  
