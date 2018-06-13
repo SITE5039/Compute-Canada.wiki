@@ -176,10 +176,12 @@ This is a condensed version of the [Compute Canada ssh instructions](https://doc
 3. ssh to graham  
 `ssh <username>@graham.computecanada.ca`
 4. When prompted enter the Compute Canada password you used to set up your account.
-5. type these command but replace "ssh-rsa blablabla" with the string you saved in step 2:  
+5. type this command (yes, same one as step 1, but now on the remote server), and if it asks you for a passphrase just press enter  
+`ssh-keygen -b 2048 -t rsa`  
+6. type these command but replace "ssh-rsa blablabla" with the string you saved in step 2:  
 `echo "" >> ~/.ssh/authorized_keys`  
 `echo "ssh-rsa blablabla" >>  ~/.ssh/authorized_keys`
-6. exit out of your ssh session (type exit)
+7. exit out of your ssh session (type exit)
 
 #### Every subsequent time
 7. ssh to graham  
