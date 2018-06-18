@@ -201,8 +201,7 @@ You should now be on the Graham server and it should not have asked you for a pa
 3. Create the mount directory on your laptop:  
 `mkdir <mount point>`  
 where \<mount point\> is any directory you choose for mounting the drive. A standard choice in linux would be /mnt/graham  
-In Mac the /mnt directory requires some workaround to be usable so a good alternative might be /usr/local/share/graham 
-\<your desktop\>/graham.
+In Mac the /mnt directory requires some workaround to be usable so a good alternative might be /usr/local/share/graham or \<your desktop\>/graham.
 
 #### Every subsequent time (perhaps added to a script to make life easier)
 Run this command to mount:  
