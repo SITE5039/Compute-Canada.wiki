@@ -259,7 +259,7 @@ Quick test:
 This should print the following output to a file called \<job id\>.out:  
 Hello World  
 
-For all the detail on launching jobs and other useful information about Graham, I highly recommend this [this Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
+For all the detail on launching jobs and other useful information about Graham, I highly recommend this [Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
 
 The [Compute Canada wiki on running jobs](https://docs.computecanada.ca/wiki/Running_jobs) is also excellent.
 
