@@ -200,9 +200,9 @@ You should now be on the Graham server and it should not have asked you for a pa
 2. install sshfs (you'll have to google it -- different steps depending on your OS)  
 3. Create the mount directory on your laptop:  
 `mkdir <mount point>`  
-where \<mount point\> is any directory you chose for mounting the drive. A standard choice in linux would be /mnt/graham
-In Mac the /mnt directory requires some workaround to be usable to good alternative might be /usr/local/share/graham 
-or on your desktop.
+where \<mount point\> is any directory you choose for mounting the drive. A standard choice in linux would be /mnt/graham  
+In Mac the /mnt directory requires some workaround to be usable so a good alternative might be /usr/local/share/graham 
+\<your desktop\>/graham.
 
 #### Every subsequent time (perhaps added to a script to make life easier)
 Run this command to mount:  
