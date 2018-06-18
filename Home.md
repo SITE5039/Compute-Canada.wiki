@@ -206,7 +206,7 @@ In Mac the /mnt directory requires some workaround to be usable so a good altern
 
 #### Every subsequent time (perhaps added to a script to make life easier)
 Run this command to mount:  
-`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> <mount point>`  
+`sshfs -o allow_other -o defer_permissions -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> <mount point>`  
 
 <a name="header6"/>
 
