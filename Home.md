@@ -256,7 +256,7 @@ Quick test:
 3. Run it  
 `sbatch launch_sim.sh`  
 
-This should print the following output to a file called <job id>.out:  
+This should print the following output to a file called \<job id\>.out:  
 Hello World  
 
 For all the detail on launching jobs and other useful information about Graham, I highly recommend this [this Compute Canada training video](https://www.youtube.com/watch?v=IiAbxPZ3BHo).    
