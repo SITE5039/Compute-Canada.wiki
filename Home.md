@@ -199,11 +199,14 @@ You should now be on the Graham server and it should not have asked you for a pa
 1. Make sure to follow the [ssh setup](#ssh_setup_linux) instructions. Passwordless ssh is a prereq for the following instructions to work.
 2. install sshfs (you'll have to google it -- different steps depending on your OS)  
 3. Create the mount directory on your laptop:  
-`mkdir /mnt/graham`
+`mkdir <mount point>`  
+where \<mount point\> is any directory you chose for mounting the drive. A standard choice in linux would be /mnt/graham
+In Mac the /mnt directory requires some workaround to be usable to good alternative might be /usr/local/share/graham 
+or on your desktop.
 
 #### Every subsequent time (perhaps added to a script to make life easier)
 Run this command to mount:  
-`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> /mnt/graham`
+`sshfs -o follow_symlinks -o ssh_command="ssh -i ~/.ssh/id_rsa" <username>@graham.computecanada.ca:/home/<username> <mount point>`  
 
 <a name="header6"/>
 
