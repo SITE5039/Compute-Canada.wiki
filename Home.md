@@ -20,7 +20,7 @@
 # What is Compute Canada?
 
 Please find the pdf of the recent presentation to prof Mao's group 
-![here](https://github.com/SITE5039/Compute-Canada/blob/master/working_on_compute_canada.pdf).
+[here](https://github.com/SITE5039/Compute-Canada/blob/master/working_on_compute_canada.pdf).
 
 Compute Canada is an infrastructure of "supercomputers": four clusters with lots of CPUs/GPUs designed for high performance computing each hosted by a different Canadian university.
 
