@@ -13,7 +13,8 @@
 [Modules and Hello World Program](#header6)  
 [Job Launching](#header7)  
 [Linux Tutorial](#header8)  
-[Globus File Transfer](#header9)  
+[Globus File Transfer](#header9)
+[Access to Mist](#header10)  
   
 <a name="header1"/>
 
@@ -298,3 +299,13 @@ Globus is an important tool for transferring large files. If you find yourself i
 The [Compute Canada wiki on Globus](https://docs.computecanada.ca/wiki/Globus) explains how to set it up and use it.
 
 Caveat: Globus does not currently work over the eduroam wireless network (due to the firewall). You need to either use it on your home (or other) network, or be plugged in on campus via ethernet. Alternatively, you could use a VPN on campus.
+
+<a name="header10"/>
+
+# Access to Mist (https://docs.scinet.utoronto.ca/index.php/Mist)
+
+Mist (https://docs.scinet.utoronto.ca/index.php/Mist) is also a Compute Canada computation resource (it’s a part of the Niagara supercomputer that is located at University of Toronto). If you already have a Compute Canada account, please follow the steps shown below:
+
+1. Go to the Compute Canada Database (CCDB) site (https://ccdb.computecanada.ca/security/login) and login ---> Go to “My Account” and “Request access to other clusters” ---> Click “Request access to Niagara and Mist” and “Join”.
+2. Send an email with your CCDB username and SOSCIP project ID (3-056) to soscip-support@scinet.utoronto.ca and keep Prof. Mao (ymao@uottawa.ca) cc-ed on that email. Your email subject could be “Request my account to be added to the SOSCIP allocation”. They will notify you by responding to the email once you have been added to the SOSCIP allocation. 
+3. Use the command `ssh -Y username@mist.scinet.utoronto.ca` to access Mist directly.
