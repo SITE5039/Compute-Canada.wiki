@@ -312,8 +312,8 @@ Caveat: Globus does not currently work over the eduroam wireless network (due to
 
 
 Basically, the way of using Mist is almost the same as our familiar GPU clusters, viz. Cedar, Graham and Beluga. Here are some main differences:
-1. SOSCIP users must submit jobs using their SOSCIP project allocation. To do so, you need to add this line in your job scripts: 
-`#SBATCH --account=soscip-3-056` 
+1. SOSCIP users must submit jobs using their SOSCIP project allocation. To do so, you need to add this line in your job scripts:  
+`#SBATCH --account=soscip-3-056`  
 Notice that on Cedar/Graham/Beluga, we use `#SBATCH --account=def-yymao` or `#SBATCH --account=rrg-yymao`.
 2. Your job's maximum running time is 24 hours.
 3. **The $HOME directory is read-only on the compute nodes. You should not submit from your $HOME directory, but rather, from your $SCRATCH directory, so that the output of your compute job can be written out. Please take a look at https://docs.scinet.utoronto.ca/index.php/Data_Management .**
