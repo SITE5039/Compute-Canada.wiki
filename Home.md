@@ -13,7 +13,7 @@
 [Modules and Hello World Program](#header6)  
 [Job Launching](#header7)  
 [Linux Tutorial](#header8)  
-[Globus File Transfer](#header9)
+[Globus File Transfer](#header9)  
 [Access to Mist](#header10)  
   
 <a name="header1"/>
@@ -302,10 +302,18 @@ Caveat: Globus does not currently work over the eduroam wireless network (due to
 
 <a name="header10"/>
 
-# Access to Mist (https://docs.scinet.utoronto.ca/index.php/Mist)
+# Access to Mist
 
-Mist (https://docs.scinet.utoronto.ca/index.php/Mist) is also a Compute Canada computation resource (it’s a part of the Niagara supercomputer that is located at University of Toronto). If you already have a Compute Canada account, please follow the steps shown below:
+[Mist](https://docs.scinet.utoronto.ca/index.php/Mist) is also a Compute Canada computation resource (it’s a part of the [Niagara](https://docs.scinet.utoronto.ca/index.php/Niagara_Quickstart) supercomputer that is located at University of Toronto). If you already have a Compute Canada account, please follow the steps shown below:
 
-1. Go to the Compute Canada Database (CCDB) site (https://ccdb.computecanada.ca/security/login) and login ---> Go to “My Account” and “Request access to other clusters” ---> Click “Request access to Niagara and Mist” and “Join”.
+1. Go to the [Compute Canada Database (CCDB) site](https://ccdb.computecanada.ca/security/login) and login ---> Go to “My Account” and “Request access to other clusters” ---> Click “Request access to Niagara and Mist” and “Join”.
 2. Send an email with your CCDB username and SOSCIP project ID (3-056) to soscip-support@scinet.utoronto.ca and keep Prof. Mao (ymao@uottawa.ca) cc-ed on that email. Your email subject could be “Request my account to be added to the SOSCIP allocation”. They will notify you by responding to the email once you have been added to the SOSCIP allocation. 
 3. Use the command `ssh -Y username@mist.scinet.utoronto.ca` to access Mist directly.
+
+
+Basically, the way of using Mist is almost the same as our familiar GPU clusters, viz. Cedar, Graham and Beluga. Here are some main differences:
+1. SOSCIP users must submit jobs using their SOSCIP project allocation. To do so, you need to add this line in your job scripts: 
+`#SBATCH --account=soscip-3-056` 
+Notice that on Cedar/Graham/Beluga, we use `#SBATCH --account=def-yymao` or `#SBATCH --account=rrg-yymao`.
+2. Your job's maximum running time is 24 hours.
+3. **The $HOME directory is read-only on the compute nodes. You should not submit from your $HOME directory, but rather, from your $SCRATCH directory, so that the output of your compute job can be written out. Please take a look at https://docs.scinet.utoronto.ca/index.php/Data_Management .**
