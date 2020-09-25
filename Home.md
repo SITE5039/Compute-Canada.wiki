@@ -316,4 +316,35 @@ Basically, the way of using Mist is almost the same as our familiar GPU clusters
 `#SBATCH --account=soscip-3-056`  
 Notice that on Cedar/Graham/Beluga, we use `#SBATCH --account=def-yymao` or `#SBATCH --account=rrg-yymao`.
 2. Your job's maximum running time is 24 hours.
-3. **The $HOME directory is read-only on the compute nodes. You should not submit from your $HOME directory, but rather, from your $SCRATCH directory, so that the output of your compute job can be written out. Please take a look at https://docs.scinet.utoronto.ca/index.php/Data_Management .**
+3. **The $HOME directory is read-only on the compute nodes. You should not submit from your $HOME directory, but rather, from your $SCRATCH directory, so that the output of your compute job can be written out. Please take a look at https://docs.scinet.utoronto.ca/index.php/Data_Management .**  
+If you want to login to the $SCRATCH directory directly every time, you can find your .bash_profile file in your home directory:  
+`[root@nia-login03 ~]# ls -l ~username/.bash_profile`  
+and add "cd $SCRATCH" in this file (via nano or other commands).
+Although you cannot sumbit jobs from your $HOME directory, your Conda environment could live in your $HOME directory.  
+4. The easiest way to install PyTorch on Mist is using IBM's Conda channel, as mentioned in [Mist wiki page](https://docs.scinet.utoronto.ca/index.php/Mist).    
+    ```
+    module load anaconda3
+    conda create -n pytorch_env_name python=3.7
+    source activate pytorch_env_name
+    conda install -c https://public.dhe.ibm.com/ibmdl/export/pub/software/server/ibm-ai/conda-early-access/ pytorch 
+    ```  
+    Notice that instead of the IBM's Conda channel in [Mist wiki page](https://docs.scinet.utoronto.ca/index.php/Mist), we use the IBM early-access Conda channel here. Once the installation finishes, please remember to clean the cache:    
+    ```
+    conda clean -y --all
+    rm -rf $HOME/.conda/pkgs/*
+    ```
+An example pytorch job script on Mist:
+```
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --gpus-per-node=1
+#SBATCH --time=10:59:59
+#SBATCH --account=soscip-3-056 #For SOSCIP projects only
+#SBATCH --ntasks=32
+#SBATCH --output=filename-%N-%j.out
+#SBATCH --mail-user=XXXXX@XXX.com
+#SBATCH --mail-type=ALL
+module load anaconda3
+source activate pytorch_env_name
+python main.py --model ResNet18 --method MG --epoch 500 --lr 0.0008 --batch_size 16
+```
