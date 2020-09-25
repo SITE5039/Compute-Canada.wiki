@@ -333,7 +333,7 @@ Although you cannot sumbit jobs from your $HOME directory, your Conda environmen
     conda clean -y --all
     rm -rf $HOME/.conda/pkgs/*
     ```
-An example pytorch job script on Mist:
+An example script for a pytorch job on Mist:
 ```
 #!/bin/bash
 #SBATCH --nodes=1
