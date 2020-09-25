@@ -14,7 +14,7 @@
 [Job Launching](#header7)  
 [Linux Tutorial](#header8)  
 [Globus File Transfer](#header9)  
-[Access to Mist](#header10)  
+[**Access to Mist (New!)**](#header10)  
   
 <a name="header1"/>
 
@@ -302,7 +302,7 @@ Caveat: Globus does not currently work over the eduroam wireless network (due to
 
 <a name="header10"/>
 
-# Access to Mist
+# Access to Mist (updated on 2020/9/24)
 
 [Mist](https://docs.scinet.utoronto.ca/index.php/Mist) is also a Compute Canada computation resource (it’s a part of the [Niagara](https://docs.scinet.utoronto.ca/index.php/Niagara_Quickstart) supercomputer that is located at University of Toronto). If you already have a Compute Canada account, please follow the steps shown below:
 
