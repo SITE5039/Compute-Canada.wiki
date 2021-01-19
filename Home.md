@@ -365,7 +365,7 @@ More comments:
     ```
     squeue -A def-yymao_gpu,def-yymao_cpu                                # For Graham and Beluga
     squeue -A def-yymao_gpu,def-yymao_cpu,rrg-yymao_gpu,rrg-yymao_cpu    # For Cedar
-    squeue -A def-yymao_gpu,def-yymao_cpu,soscip-3-056 # For Mist
+    squeue -A def-yymao_gpu,def-yymao_cpu,soscip-3-056                   # For Mist
     ```
     For example, the status "PD" means your job is waiting and "R" means your job is running.
 * Every group has a target usage level. Check the (GPU) job priority and fair-share by:
