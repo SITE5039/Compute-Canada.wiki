@@ -334,27 +334,27 @@ Although you cannot sumbit jobs from your $HOME directory, your Conda environmen
     conda clean -y --all
     rm -rf $HOME/.conda/pkgs/*
     ```
-An example script for a pytorch job on Mist:
-```
-#!/bin/bash
-#SBATCH --nodes=1
-#SBATCH --gpus-per-node=1
-#SBATCH --time=10:59:59
-#SBATCH --account=soscip-3-056 #For SOSCIP projects only
-#SBATCH --ntasks=32
-#SBATCH --output=filename-%N-%j.out
-#SBATCH --mail-user=XXXXX@XXX.com
-#SBATCH --mail-type=ALL
-module load anaconda3
-source activate pytorch_env_name
-python main.py --model ResNet18 --method MG --epoch 500 --lr 0.0008 --batch_size 16
-```
+    An example script for a pytorch job on Mist:
+    ```
+    #!/bin/bash
+    #SBATCH --nodes=1
+    #SBATCH --gpus-per-node=1
+    #SBATCH --time=10:59:59
+    #SBATCH --account=soscip-3-056 #For SOSCIP projects only
+    #SBATCH --ntasks=32
+    #SBATCH --output=filename-%N-%j.out
+    #SBATCH --mail-user=XXXXX@XXX.com
+    #SBATCH --mail-type=ALL
+    module load anaconda3
+    source activate pytorch_env_name
+    python main.py --model ResNet18 --method MG --epoch 500 --lr 0.0008 --batch_size 16
+    ```
 
 More comments:
 * /scratch is to be used primarily for temporary or transient files, checkpoint dumps, for all the results of your computations and simulations. Moreover, you may lose your files in /scratch which have not been accessed for more than TWO months. One option to keep your datasets is to put them in /home, for example, you could download the CIFAR-10 dataset in $HOME/datasets, and when you use pytorch in /scratch, you can write something like:
     ```
     from torchvision import datasets, transforms
-    dataset = datasets.CIFAR10(root='/home/y/yymao/geothe9/datasets', download=False, train=train, transform=transform)
+    dataset = datasets.CIFAR10(root='/home/y/yymao/geothe9/datasets', download=False, train=True, transform=transform)
     ```
     Replace 'geothe9' with your own username.
 
