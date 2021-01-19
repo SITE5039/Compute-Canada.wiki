@@ -15,6 +15,7 @@
 [Linux Tutorial](#header8)  
 [Globus File Transfer](#header9)  
 [**Access to Mist (New!)**](#header10)  
+[Some useful commands](#header11)  
   
 <a name="header1"/>
 
@@ -348,3 +349,29 @@ module load anaconda3
 source activate pytorch_env_name
 python main.py --model ResNet18 --method MG --epoch 500 --lr 0.0008 --batch_size 16
 ```
+
+More comments:
+* /scratch is to be used primarily for temporary or transient files, checkpoint dumps, for all the results of your computations and simulations. Moreover, you may lose your files in /scratch which have not been accessed for more than TWO months. One option to keep your datasets is to put them in /home, for example, you could download the CIFAR-10 dataset in $HOME/datasets, and when you use pytorch in /scratch, you can write something like:
+    ```
+    from torchvision import datasets, transforms
+    dataset = datasets.CIFAR10(root='/home/y/yymao/geothe9/datasets', download=False, train=train, transform=transform)
+    ```
+    Replace 'geothe9' with your own username.
+
+<a name="header11"/>
+
+# Some useful commands
+* Check all the current job status of our group's by
+    ```
+    squeue -A def-yymao_gpu,def-yymao_cpu                                # For Graham and Beluga
+    squeue -A def-yymao_gpu,def-yymao_cpu,rrg-yymao_gpu,rrg-yymao_cpu    # For Cedar
+    squeue -A def-yymao_gpu,def-yymao_cpu,soscip-3-056 # For Mist
+    ```
+    For example, the status "PD" means your job is waiting and "R" means your job is running.
+* Every group has a target usage level. Check the (GPU) job priority and fair-share by:
+    ```
+    sshare -l -A def-yymao_gpu          # For Graham, Beluga and Cedar
+    sshare -l -A rrg-yymao_gpu          # For Cedar
+    sshare -l -A soscip-3-056 -a        # For Mist
+    ```
+    In short, high "LevelFS" indicates high priority. 
